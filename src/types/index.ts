@@ -23,6 +23,7 @@ export interface Student {
   grade: number
   status: 'active' | 'inactive' | 'graduated'
   avatar?: string
+  address?: string
   createdAt: string
 }
 

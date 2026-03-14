@@ -94,14 +94,14 @@ const router = createRouter({
   routes
 })
 
-router.beforeEach((to, from, next) => {
+router.beforeEach((to, _from, next) => {
   const userStore = useUserStore()
   
   if (to.meta.requiresAuth && !userStore.isLoggedIn) {
     next('/login')
   } else if (to.path === '/login' && userStore.isLoggedIn) {
     next('/dashboard')
-  } else if (to.meta.roles && !to.meta.roles.includes(userStore.userRole || '')) {
+  } else if (to.meta.roles && Array.isArray(to.meta.roles) && !(to.meta.roles as string[]).includes(userStore.userRole || '')) {
     next('/dashboard')
   } else {
     next()
@@ -152,5 +152,5 @@ export function getMenuItems(): MenuItem[] {
     }
   ]
   
-  return allMenus.filter(menu => !menu.roles || menu.roles.includes(userRole || ''))
+  return allMenus.filter(menu => !menu.roles || menu.roles.includes((userRole || '') as 'admin' | 'teacher' | 'student'))
 }
