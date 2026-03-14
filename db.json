@@ -1,0 +1,235 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "123456",
+      "role": "admin",
+      "name": "系统管理员",
+      "email": "admin@school.edu.cn",
+      "phone": "13800000000",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Admin",
+      "status": "active",
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "2",
+      "username": "teacher",
+      "password": "123456",
+      "role": "teacher",
+      "name": "张老师",
+      "email": "teacher@school.edu.cn",
+      "phone": "13800000001",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Teacher",
+      "status": "active",
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "3",
+      "username": "student",
+      "password": "123456",
+      "role": "student",
+      "name": "李同学",
+      "email": "student@school.edu.cn",
+      "phone": "13800000002",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Student",
+      "status": "active",
+      "createdAt": "2024-01-01"
+    }
+  ],
+  "students": [
+    {
+      "id": "s1",
+      "name": "李晓明",
+      "studentId": "2024001",
+      "gender": "male",
+      "birthday": "2005-03-15",
+      "phone": "13800138001",
+      "email": "lixiaoming@student.edu.cn",
+      "major": "计算机科学与技术",
+      "class": "计科2401",
+      "grade": 2024,
+      "address": "北京市海淀区中关村大街1号",
+      "status": "active",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Felix",
+      "createdAt": "2024-09-01"
+    },
+    {
+      "id": "s2",
+      "name": "王小红",
+      "studentId": "2024002",
+      "gender": "female",
+      "birthday": "2005-06-20",
+      "phone": "13800138002",
+      "email": "wangxiaohong@student.edu.cn",
+      "major": "软件工程",
+      "class": "软工2401",
+      "grade": 2024,
+      "address": "上海市浦东新区世纪大道200号",
+      "status": "active",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Aneka",
+      "createdAt": "2024-09-01"
+    },
+    {
+      "id": "s3",
+      "name": "张建国",
+      "studentId": "2023003",
+      "gender": "male",
+      "birthday": "2004-11-08",
+      "phone": "13800138003",
+      "email": "zhangjianguo@student.edu.cn",
+      "major": "人工智能",
+      "class": "智能2301",
+      "grade": 2023,
+      "address": "广州市天河区天河路100号",
+      "status": "active",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=John",
+      "createdAt": "2023-09-01"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "t1",
+      "name": "张伟强",
+      "teacherId": "T001",
+      "gender": "male",
+      "phone": "13900139001",
+      "email": "zhangweiqiang@teacher.edu.cn",
+      "department": "计算机学院",
+      "title": "教授",
+      "status": "active",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=John",
+      "createdAt": "2020-08-01"
+    },
+    {
+      "id": "t2",
+      "name": "李晓梅",
+      "teacherId": "T002",
+      "gender": "female",
+      "phone": "13900139002",
+      "email": "lixiaomei@teacher.edu.cn",
+      "department": "软件学院",
+      "title": "副教授",
+      "status": "active",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Emily",
+      "createdAt": "2021-08-01"
+    },
+    {
+      "id": "t3",
+      "name": "王建国",
+      "teacherId": "T003",
+      "gender": "male",
+      "phone": "13900139003",
+      "email": "wangjianguo@teacher.edu.cn",
+      "department": "人工智能学院",
+      "title": "讲师",
+      "status": "active",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Michael",
+      "createdAt": "2022-08-01"
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "name": "数据结构",
+      "code": "CS101",
+      "credit": 4,
+      "teacherId": "t1",
+      "teacher": "张伟强",
+      "department": "计算机学院",
+      "semester": "2024-2025-1",
+      "maxStudents": 60,
+      "currentStudents": 45,
+      "status": "open",
+      "description": "学习基本的数据结构和算法",
+      "createdAt": "2024-07-01"
+    },
+    {
+      "id": "c2",
+      "name": "数据库原理",
+      "code": "CS102",
+      "credit": 3,
+      "teacherId": "t2",
+      "teacher": "李晓梅",
+      "department": "软件学院",
+      "semester": "2024-2025-1",
+      "maxStudents": 50,
+      "currentStudents": 48,
+      "status": "full",
+      "description": "学习关系数据库设计和SQL语言",
+      "createdAt": "2024-07-01"
+    },
+    {
+      "id": "c3",
+      "name": "机器学习",
+      "code": "AI101",
+      "credit": 3,
+      "teacherId": "t3",
+      "teacher": "王建国",
+      "department": "人工智能学院",
+      "semester": "2024-2025-1",
+      "maxStudents": 40,
+      "currentStudents": 35,
+      "status": "open",
+      "description": "学习机器学习基础理论和实践",
+      "createdAt": "2024-07-01"
+    }
+  ],
+  "scores": [
+    {
+      "id": "sc1",
+      "studentId": "s1",
+      "courseId": "c1",
+      "score": 92,
+      "semester": "2024-2025-1",
+      "createdAt": "2025-01-15"
+    },
+    {
+      "id": "sc2",
+      "studentId": "s1",
+      "courseId": "c2",
+      "score": 88,
+      "semester": "2024-2025-1",
+      "createdAt": "2025-01-15"
+    },
+    {
+      "id": "sc3",
+      "studentId": "s2",
+      "courseId": "c1",
+      "score": 95,
+      "semester": "2024-2025-1",
+      "createdAt": "2025-01-15"
+    },
+    {
+      "id": "sc4",
+      "studentId": "s3",
+      "courseId": "c3",
+      "score": 85,
+      "semester": "2024-2025-1",
+      "createdAt": "2025-01-15"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "新学生注册",
+      "type": "student",
+      "description": "新学生李晓明完成注册",
+      "createdAt": "2025-03-13 10:00:00"
+    },
+    {
+      "id": "a2",
+      "title": "新课程创建",
+      "type": "course",
+      "description": "张伟强老师创建了新课程：数据结构",
+      "createdAt": "2025-03-13 09:30:00"
+    },
+    {
+      "id": "a3",
+      "title": "教师信息更新",
+      "type": "teacher",
+      "description": "李晓梅老师更新了个人信息",
+      "createdAt": "2025-03-13 09:00:00"
+    }
+  ]
+}
